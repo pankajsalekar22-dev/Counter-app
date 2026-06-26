@@ -1,0 +1,42 @@
+.con{
+    background-color: #ccb8b8;
+    width: 300px;
+    height: 300px;
+    border-radius: 80px;
+   text-align: center;
+   padding-top: 30px;
+
+}
+
+.AdBtn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.subtn{
+   width: 60px;
+    height: 60px;
+    border-radius: 50%;
+     border: none;
+     cursor: pointer;
+     margin-left: 30px;
+}
+
+.Data{
+    padding: 15px;
+    font-size: 50px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width : 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+   text-align: center;
+}
+
+
+
+
+
